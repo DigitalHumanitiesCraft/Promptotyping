@@ -10,7 +10,7 @@ status: active
 language: en
 version: "2.0"
 created: 2026-05-09
-updated: 2026-11-14
+updated: 2026-11-15
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 template:
@@ -38,6 +38,13 @@ related: [project, specification]
 ## Entries
 
 The entries up to 2026-11-14 are condensed into the milestone entries below, and their full wording stands in the Git history (`git show f211631:knowledge/journal.md`).
+
+### 2026-11-15 PNG renders of the two figures beside their SVG sources
+
+- Trigger: the operator asked for the figures to be placed in the manuscript's Google Doc. The Docs interface takes an image only from a public address and only as PNG, JPEG or GIF, and the site held the figures as SVG.
+- Decided: the renders lie beside their sources under the same names, `assets/img/promptotyping-practice.png` and `assets/img/promptotype-example.png`. The page keeps showing the SVG files and does not link the renders.
+- Changed: the two PNG files, copied unchanged from the folder `figures/` of the manuscript's repository, where they were rendered on 2026-11-14 from the SVG sources of that day.
+- Evidence: `promptotype-example.svg` here and the SVG source of the second render are the same file byte for byte, and `promptotyping-practice.svg` differs from the source of the first render in one line of its description text, which is not drawn. The agent looked at both renders before the commit.
 
 ### 2026-11-14 The knowledge base contextualises the data, and the example leads to the running project
 
