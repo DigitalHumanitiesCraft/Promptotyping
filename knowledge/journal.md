@@ -10,7 +10,7 @@ status: active
 language: en
 version: "2.0"
 created: 2026-05-09
-updated: 2026-11-15
+updated: 2026-11-17
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 template:
@@ -38,6 +38,13 @@ related: [project, specification]
 ## Entries
 
 The entries up to 2026-11-14 are condensed into the milestone entries below, and their full wording stands in the Git history (`git show f211631:knowledge/journal.md`).
+
+### 2026-11-17 Open points as pointers to issues
+
+- Trigger: the operator stated that `## Open` in a journal should also be, and in most cases is, a plain pointer to Git issues. The skill takes this up in its version 2.0.0, and the templates it reads before creating a document said that every point is written out.
+- Decided: where a project tracks its work in issues, a point is mostly a pointer with number and title, and the issue holds the detail. A pointer to an issue of another repository names that repository, as in `owner/repo#12`. In such a project the agent proposes an issue for a point without one and creates it only when the user agrees, the operator's choice among proposing, only pointing and creating unasked. A point handed to a named recipient keeps the recipient's name beside the pointer.
+- Changed: `templates/convention.md`, section Journal, open points and condensing, `templates/journal.md`, `templates/action-layer.md`, `knowledge/practice.md`, `CHANGELOG.md`, and in `knowledge/specification.md` the date of the skill's version 2.0.0, now 2026-11-17.
+- Evidence: commit 552d2d3 of the repository `promptotyping-skill`, tagged `v2.0.0`, with the same rule in `references/handoff.md`, step 3 and section Passing a step to someone else.
 
 ### 2026-11-15 PNG renders of the two figures beside their SVG sources
 

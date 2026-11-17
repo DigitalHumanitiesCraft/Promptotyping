@@ -4,7 +4,7 @@ slug: journal
 version: "0.7"
 status: complete
 language: en
-updated: 2026-11-14
+updated: 2026-11-17
 machine-url: https://dhcraft.org/Promptotyping/templates/journal.md
 ---
 # Journal template
@@ -25,7 +25,7 @@ Durable substantive and procedural content lies in declarative knowledge documen
 
 ## Structural principles
 
-1. `## Open` stands at the beginning and holds the complete current list of what is open. This includes unfinished work, unchecked results, questions that wait for the researchers, and work handed to a named recipient. Each handoff rewrites the section as a whole. A settled point leaves it, and an entry beneath records how it was settled. When nothing is open, the section says "Nothing open." The heading `## Open` and this sentence are fixed strings and stay English even in a German journal, because agents and tools recognise the section by them.
+1. `## Open` stands at the beginning and holds the complete current list of what is open. This includes unfinished work, unchecked results, questions that wait for the researchers, and work handed to a named recipient. Where the project tracks its work in issues, a point is mostly a plain pointer to its issue, and the issue holds the detail. Each handoff rewrites the section as a whole. A settled point leaves it, and an entry beneath records how it was settled. When nothing is open, the section says "Nothing open." The heading `## Open` and this sentence are fixed strings and stay English even in a German journal, because agents and tools recognise the section by them.
 2. One entry is written per substantively connected step of the work. Session boundaries produce no entry of their own unless they conclude such a step.
 3. An entry carries the fields Trigger, Found, Decided, Rejected, Corrected, Changed and Evidence, as far as they have content. Fields without content are omitted. A rejected alternative stands with its reason under Rejected, and a correction stands under Corrected with a pointer to the earlier statement.
 4. Judgements of the researchers and of the user who directs the work stand verbatim in the field Decided, introduced with the role of the person who gave them, such as "Researchers:". A delegated decision carries a statement of origin that names who decided under which delegation and that the decision can be revised. The judgement of the researchers on a Promptotype is an entry of its own in their words.
@@ -47,7 +47,7 @@ The journal follows the required core of the [convention](convention.md). The fo
 
 ### Open
 
-The section follows immediately after the H1. Each point is concrete enough for the next session to begin at once, for example "A quarter of the datings carry no certainty attribute, and how uncertain dates are displayed is open." A point handed to a named recipient names that recipient and what they need to begin, namely source, state and evidence. If the recipient works in another repository, the point stands in `## Open` of the journal there. When nothing is open, the section says only "Nothing open."
+The section follows immediately after the H1. Where the project tracks its work in issues, as on GitHub, a point is mostly a plain pointer to its issue with number and title, such as "#12 Map view does not show the letters dated only to a year", and the issue holds the detail. A pointer to an issue of another repository names that repository, as in `owner/repo#12`. In such a project the agent proposes an issue for a point without one and creates it only when the user agrees. A point without an issue is written out, concrete enough for the next session to begin at once, for example "A quarter of the datings carry no certainty attribute, and how uncertain dates are displayed is open." A point handed to a named recipient names that recipient and what they need to begin, namely source, state and evidence, or, where the point has an issue, the recipient and the pointer. If the recipient works in another repository, the point stands in `## Open` of the journal there. When nothing is open, the section says only "Nothing open."
 
 ### Entries
 
@@ -113,10 +113,11 @@ related: [project, specification]
 
 Nothing open.
 
-<!-- Complete current list of what is open, rewritten at every handoff. The heading and "Nothing open." are fixed strings in every language. One point per line, concrete enough to begin at once:
+<!-- Complete current list of what is open, rewritten at every handoff. The heading and "Nothing open." are fixed strings in every language. One point per line, a pointer to its issue where it has one, otherwise concrete enough to begin at once:
 
+- [#Issue number and title]
 - [Unfinished work, unchecked result or question to the researchers, with its location]
-- [Handover to a recipient: source, state, evidence]
+- [Handover to a recipient: recipient and pointer, or recipient, source, state, evidence]
 -->
 
 ## Entries
@@ -148,7 +149,7 @@ Nothing open.
 
 At repository setup the block is created as `knowledge/journal.md`. At session start the agent reads, after the action layer and `knowledge/INDEX.md`, the beginning of the journal, that is `## Open` and the most recent entry. It reads older entries and `journal-archive.md` only when a reason for a decision is needed.
 
-At the handoff at the end of a session the agent adds, beneath `## Open`, the entries for the steps of the session's work that the journal does not yet record, each with the applicable fields and at least one piece of evidence. Before that it has written durable content into its target documents. It then rewrites `## Open` as the complete current list and commits. A handover to a named recipient runs the same way, and the point under `## Open` names recipient, source, state and evidence.
+At the handoff at the end of a session the agent adds, beneath `## Open`, the entries for the steps of the session's work that the journal does not yet record, each with the applicable fields and at least one piece of evidence. Before that it has written durable content into its target documents. It then rewrites `## Open` as the complete current list, with a pointer for each point that has an issue, and commits. A handover to a named recipient runs the same way, and the point under `## Open` names the recipient with the pointer to the issue, or, where there is none, recipient, source, state and evidence.
 
 A condensing follows the procedure in the section Condensing and archive. After the transfer the agent checks hashes with `git cat-file -e`, links and anchors, and every external citation by a search against the new journal and the archive. If a cited heading changes, the citing text is updated with it.
 

@@ -8,7 +8,7 @@ method:
   url: https://dhcraft.org/Promptotyping/
 status: complete
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-17
 template:
   name: Domain knowledge template
   version: 0.3
@@ -100,7 +100,7 @@ The project knowledge base is the set of knowledge documents of a project, those
 
 A description of a project's pipeline is declarative, because it states something about the subject, while the process document holds the work on the project. A project adds a document when it has the function for it, such as `design.md` for an interface or `testing.md` for what its tests guarantee. The file name carries the function before the document is opened, and each document follows its template in this repository, as far as the material fills it.
 
-The journal opens with the section `## Open`, the complete current list of what the next session needs, rewritten at every handoff and reading "Nothing open." when nothing is. Its entries follow newest first, one per coherent step of the work, with evidence. When the older entries no longer help a reader understand the current state, the journal is condensed, and their full wording goes to `journal-archive.md` or, in a published knowledge base, stays in the Git history alone. Accepted work that has not begun belongs in the specification or a plan.
+The journal opens with the section `## Open`, the complete current list of what the next session needs, rewritten at every handoff and reading "Nothing open." when nothing is. Where the project tracks its work in issues, a point there is mostly a pointer to its issue. The journal's entries follow newest first, one per coherent step of the work, with evidence. When the older entries no longer help a reader understand the current state, the journal is condensed, and their full wording goes to `journal-archive.md` or, in a published knowledge base, stays in the Git history alone. Accepted work that has not begun belongs in the specification or a plan.
 
 Generated documents are rendered by a named command, marked as such and never edited by hand. Durable documents state quantities that change as the work proceeds qualitatively or point to the source that holds the current figure.
 

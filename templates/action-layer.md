@@ -4,7 +4,7 @@ slug: action-layer
 version: "0.7"
 status: complete
 language: en
-updated: 2026-11-14
+updated: 2026-11-17
 machine-url: https://dhcraft.org/Promptotyping/templates/action-layer.md
 ---
 # Action layer template
@@ -55,7 +55,7 @@ After the action layer has loaded, the reading path begins with `knowledge/INDEX
 
 This section states the portable practice core as a list of rules, made concrete for the project.
 
-- At every session start the agent reads `## Open` at the beginning of `knowledge/journal.md`. Before using an open or handed-over point, it checks the point's source and current goal and first integrates durable content into the responsible declarative knowledge document or agent instruction document. At the handoff at the end of a session it adds the session's entries and rewrites `## Open` as the complete current list, with "Nothing open." when nothing remains. A `knowledge/handoff.md` that still exists hands its points over to `## Open` in the process.
+- At every session start the agent reads `## Open` at the beginning of `knowledge/journal.md`. Before using an open or handed-over point, it checks the point's source and current goal and first integrates durable content into the responsible declarative knowledge document or agent instruction document. At the handoff at the end of a session it adds the session's entries and rewrites `## Open` as the complete current list, with "Nothing open." when nothing remains. Where the project tracks its work in issues, a point is mostly a pointer to its issue, naming the repository when the issue lies in another one, and the agent proposes an issue for a point without one and creates it only when the user agrees. A `knowledge/handoff.md` that still exists hands its points over to `## Open` in the process.
 - The journal receives one entry per substantively connected step of the work, with the applicable fields of the [journal template](journal.md) (Trigger, Found, Decided, Rejected, Corrected, Changed, Evidence). Current project status, accepted work and detailed results of checks lie in their responsible documents.
 - The journal is condensed when its older entries no longer help a reader understand the current state. `## Open` and the five most recent entries stay, the wording of older entries goes to `journal-archive.md`, and the procedure follows the [journal template](journal.md), section Condensing and archive.
 - The agent invents no values, terms or quotations and asks instead of guessing when knowledge is missing. The section names the checkpoints specific to the project, meaning which results go to the researchers for scholarly validation and when, which run as verification or agentic review, and what never runs without approval. Where machine checks exist (tests, validation scripts, data contracts), it names them as mandatory runs.
@@ -122,7 +122,7 @@ The knowledge documents lie in `knowledge/`. At every session start, after this 
 ## Working rules
 
 - At every session start, read `## Open` in `knowledge/journal.md`. Check the source and current goal of each point used and first integrate durable content into the responsible document.
-- At the end of a session, add the session's entries and rewrite `## Open` as the complete current list, with "Nothing open." when nothing remains.
+- At the end of a session, add the session's entries and rewrite `## Open` as the complete current list, with "Nothing open." when nothing remains. [Where the project tracks its work in issues:] Write a point that has an issue as a pointer to it, as `owner/repo#N` for an issue of another repository, and propose an issue for a point without one, created only when the user agrees.
 - For each substantively connected step of the work, write one journal entry with the applicable fields Trigger, Found, Decided, Rejected, Corrected, Changed and Evidence. Keep current project status, accepted work and detailed results of checks in their responsible documents.
 - When older journal entries no longer explain the current state, leave `## Open` and the five most recent entries standing, append the wording of older entries to `knowledge/journal-archive.md` and fold them into milestone entries.
 - Invent nothing. [Rule specific to the project, naming which values, terms and quotations may come only from which sources.] When knowledge is missing, ask instead of guessing.

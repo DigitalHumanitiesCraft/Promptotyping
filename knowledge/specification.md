@@ -7,7 +7,7 @@ status: complete
 language: en
 version: "2.0"
 created: 2026-05-09
-updated: 2026-11-14
+updated: 2026-11-17
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 method:
@@ -234,7 +234,7 @@ Effect. Paper work does not happen here. Earlier commits keep their content, so 
 
 Context. From 2026-08-21 a separate `knowledge/handoff.md` held open points, while the journal held history.
 
-Choice. The journal opens with `## Open` and condenses into `journal-archive.md` (convention and skill 2.0.0 of 2026-11-14), and `handoff.md` is gone. A published knowledge base may keep the earlier wording in the Git history alone and says in its journal where.
+Choice. The journal opens with `## Open` and condenses into `journal-archive.md` (convention of 2026-11-14, skill 2.0.0 of 2026-11-17), and `handoff.md` is gone. A published knowledge base may keep the earlier wording in the Git history alone and says in its journal where.
 
 Justification. Two carriers for what is open drifted, and the journal is read at every session start anyway. The earlier entries of this journal were written in German as internal working notes, which a published folder does not carry.
 
