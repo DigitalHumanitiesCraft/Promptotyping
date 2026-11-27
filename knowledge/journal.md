@@ -39,6 +39,13 @@ related: [project, specification]
 
 The entries up to 2026-11-14 are condensed into the milestone entries below, and their full wording stands in the Git history (`git show f211631:knowledge/journal.md`).
 
+### 2026-11-27 Wissensbilanz case study withdrawn
+
+- Trigger: the operator decided on 2026-11-27 to delete the repository `DigitalHumanitiesCraft/vetmed-wissensbilanz` from GitHub, which also ends its live page. The case study linked both.
+- Decided: the case study leaves this repository with its row on the page, so that the page links no address that stops answering. The knowledge of the project is kept outside this repository.
+- Changed: `case-studies/vetmedai-wissensbilanz.md` removed, its row removed from the section Use cases of `index.html`, `CHANGELOG.md`.
+- Evidence: a search of the repository for `wissensbilanz` finds only this entry and the changelog line, and the page served locally lists the remaining use cases without a gap.
+
 ### 2026-11-17 Open points as pointers to issues
 
 - Trigger: the operator stated that `## Open` in a journal should also be, and in most cases is, a plain pointer to Git issues. The skill takes this up in its version 2.0.0, and the templates it reads before creating a document said that every point is written out.
