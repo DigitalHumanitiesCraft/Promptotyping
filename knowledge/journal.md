@@ -37,6 +37,12 @@ related: [project, specification]
 
 ## Entries
 
+### 2026-11-28 Repository citation
+
+- Changed: The Cite section gives the GitHub repository as the copyable reference. A separate link identifies the method article and template bundle archived on 14 July 2026.
+- Evidence: [Zenodo record for version 2.0.0](https://doi.org/10.5281/zenodo.21353909).
+
+
 The entries up to 2026-11-14 are condensed into the milestone entries below, and their full wording stands in the Git history (`git show f211631:knowledge/journal.md`).
 
 ### 2026-11-27 Wissensbilanz case study withdrawn
