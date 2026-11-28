@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light;
+  --paper: #faf9f5;
+  --ink: #252b27;
+  --muted: #525b54;
+  --hairline: #d6d7ce;
+  --link: #245b5b;
+  --signal: #6b4b37;
+  --header: 4.75rem;
+  --split: 57%;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  scroll-padding-block-start: var(--header);
+}
+* { box-sizing: border-box; }
+body, figure, h1, h2, p, ul, dl, dd, blockquote { margin: 0; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .21em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+.skip { position: fixed; z-index: 5; left: .5rem; top: -9rem; padding: .8rem; background: white; }
+.skip:focus { top: .5rem; }
+header { z-index: 3; position: sticky; top: 0; min-height: var(--header); display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-inline: clamp(1rem,4vw,6rem); background: var(--paper); border-bottom: 1px solid var(--hairline); }
+.brand { font: 600 1.55rem Georgia,serif; letter-spacing: -.055em; text-decoration: none; color: var(--ink); }
+nav { display: flex; gap: clamp(.35rem,1.65vw,2rem); }
+nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .15rem; color: var(--muted); text-decoration: none; font-size: .91rem; }
+nav a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: .5rem; }
+.spread { display: grid; grid-template-columns: var(--split) minmax(0,1fr); max-width: 120rem; margin-inline: auto; }
+.stage { position: sticky; top: var(--header); height: calc(100svh - var(--header)); display: grid; grid-template-rows: minmax(0,1fr) auto; align-self: start; padding: clamp(.5rem,1.5vw,2rem); overflow: hidden; }
+.art { position: relative; margin: auto; width: min(100%,calc(100svh - var(--header) - 6rem)); aspect-ratio: 1; isolation: isolate; }
+.planet { position: absolute; inset: 9%; transform: translate(var(--dx,0%),var(--dy,0%)) scale(var(--zoom,1)); transition: transform .65s ease; }
+.world { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }
+.vibe-world { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity .4s; }
+.stage[data-chapter="vibe"] .vibe-world { opacity: 1; }
+.stage[data-chapter="vibe"] .world { opacity: 0; }
+.world { transition: opacity .4s; }
+.demos { display: flex; gap: 1rem; margin-top: 1.7rem; }
+.demos a { flex: 1; min-width: 0; font-size: .94rem; }
+.demos img { display: block; width: 100%; height: clamp(3.6rem,7.3vw,7.4rem); object-fit: contain; background: white; border: 1px solid var(--hairline); margin-bottom: .55rem; }
+.leader { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; color: var(--signal); }
+.line { fill: none; stroke: currentColor; stroke-width: .4; stroke-linecap: round; stroke-linejoin: round; }
+.annotation { position: absolute; bottom: 0; left: 5%; padding: .25em .55em; color: var(--signal); background: var(--paper); font-size: clamp(.83rem,1.1vw,1.05rem); font-weight: 600; }
+figcaption { padding: .5rem 4%; font-size: .8rem; color: var(--muted); }
+figcaption span { margin-left: .7rem; }
+article { padding-inline: clamp(1.1rem,3.2vw,5rem) clamp(1.1rem,4vw,5rem); }
+section { min-height: calc(100svh - var(--header)); display: grid; align-items: center; padding-block: 3rem; }
+section > div { max-width: 34rem; }
+h1,h2 { font: 500 clamp(2.8rem,5.2vw,5.6rem)/.99 Georgia,"Times New Roman",serif; letter-spacing: -.055em; }
+h1 em,h2 em { display: block; font-weight: 400; }
+p,dd,blockquote { font-size: clamp(1.05rem,1.35vw,1.44rem); line-height: 1.52; }
+p { margin-block-start: 1.45rem; }
+.resources { padding: 0; margin-top: 1.5rem; list-style: none; }
+.resources a { display: inline-flex; align-items: center; min-height: 44px; }
+dl { margin-top: 1.5rem; }
+dt { font: 600 .98rem Consolas,monospace; margin-top: .85rem; }
+dd { font-size: 1rem; }
+blockquote { margin-top: 1.5rem; padding-left: 1rem; border-left: 2px solid var(--hairline); font-family: Georgia,serif; font-style: italic; }
+@media(max-width: 52rem) {
+  :root { --header: 6.2rem; }
+  header { display: block; padding: .7rem 1rem .1rem; }
+  nav { overflow-x: auto; gap: 1rem; }
+  nav a { flex: none; }
+  .spread { display: block; }
+  .stage { z-index: 2; height: 34svh; padding: 0; background: var(--paper); }
+  .art { width: min(100%,33svh); }
+  .annotation { font-size: .75rem; padding: .1em .3em; }
+  figcaption { display: none; }
+  article { padding-inline: clamp(1.25rem,7vw,3rem); }
+  section { scroll-margin-top: 34svh; padding-block: 1.5rem 3.5rem; min-height: calc(100svh - var(--header) - 34svh); }
+  h1,h2 { font-size: clamp(2.45rem,8vw,4rem); }
+  h1 em,h2 em { display: inline; }
+}
+@media (max-height: 34rem) and (max-width: 52rem) {
+  .stage { position: static; height: 9rem; }
+  .art { width: 9rem; }
+  section { scroll-margin-top: 0; }
+}
+@media(prefers-reduced-motion: reduce) { .planet,.vibe-world,.world { transition: none; } }
+
+/* The opening composition follows the thesis slide. The two paths start at their terms. */
+.thesis { position: relative; display: grid; grid-template-columns: minmax(0,45fr) minmax(0,55fr); align-items: center; gap: clamp(1rem,2.4vw,3rem); padding: clamp(1.5rem,4vw,6rem); min-height: 100svh; background: white; color: #101010; }
+.thesis-world { display: block; width: 100%; max-height: 86svh; object-fit: contain; }
+.thesis-copy { max-width: 55rem; }
+.thesis h1 { font: 700 clamp(2.05rem,2.9vw,4rem)/1.12 "Helvetica Neue",Arial,sans-serif; letter-spacing: -.035em; }
+.thesis h1 em { display: inline; font-weight: inherit; }
+.outline { margin: clamp(2.5rem,7vh,6rem) 0 0; padding-inline-start: 1.6em; font-size: clamp(1.4rem,2.3vw,3rem); line-height: 1.16; }
+.outline > li + li { margin-top: clamp(1.2rem,3.5vh,3rem); }
+.outline a { color: inherit; text-decoration: none; }
+.outline a:hover { text-decoration: underline; }
+.outline ul { margin: .35em 0 0; padding-inline-start: 1.22em; list-style-type: circle; font-size: .89em; }
+.outline li li + li { margin-top: .24em; }
+.overview-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+nav a[aria-current] { font-weight: 700; }
+@media(max-width:52rem) {
+ .thesis { grid-template-columns: 1fr; gap: .8rem; padding: 1.25rem; align-content: center; }
+ .thesis-world { height: min(37svh,22rem); }
+ .thesis h1 { font-size: clamp(1.55rem,5.5vw,2.4rem); }
+ .outline { margin-top: 1.2rem; font-size: clamp(1.05rem,4vw,1.65rem); }
+ .outline > li + li { margin-top: .65rem; }
+ .outline a { display: inline-block; padding-block: .2rem; }
+ .overview-lines { display: none; }
+ #knowledge-link { text-decoration: underline; text-decoration-color: #8a49c8; }
+ #agents-link { text-decoration: underline; text-decoration-color: #3382b2; }
+}

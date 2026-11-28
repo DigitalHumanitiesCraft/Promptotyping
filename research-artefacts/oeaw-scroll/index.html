@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promptotyping | Vibe of Code</title>
+  <link rel="stylesheet" href="story.css">
+  <script type="module" src="story.js"></script>
+</head>
+<body>
+<a class="skip" href="#vibe">Skip to the talk</a>
+<div class="thesis" id="overview">
+  <img class="thesis-world" src="assets/planet.png" alt="A watercolor planet with an Obsidian vault, Markdown documents, research data and agents at work.">
+  <div class="thesis-copy">
+    <h1>With generative AI, we can explore possible tools and models <em>by building them.</em></h1>
+    <ul class="outline">
+      <li><a href="#vibe"><i>Vibe Coding in 2024</i></a></li>
+      <li><a href="#knowledge">Promptotyping</a>
+        <ul><li><a id="knowledge-link" href="#knowledge">Knowledge Engineering</a></li>
+        <li><a id="agents-link" href="#agents">Agentic Engineering</a></li></ul>
+      </li>
+      <li><a href="#explorer">Building CorrespExplorer for the Hugo Schuchardt Archiv</a></li>
+    </ul>
+  </div>
+  <svg class="overview-lines" aria-hidden="true" focusable="false">
+    <defs><marker id="purple-tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a49c8"/></marker><marker id="blue-tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3382b2"/></marker></defs>
+    <g class="knowledge-lines" stroke="#8a49c8" marker-end="url(#purple-tip)"><path/><path/><path/></g>
+    <g class="agent-lines" stroke="#3382b2" marker-end="url(#blue-tip)"><path/><path/></g>
+  </svg>
+</div>
+<header>
+  <a class="brand" href="#overview">Promptotyping</a>
+  <nav aria-label="Chapters">
+    <a href="#vibe">Vibe Coding</a><a href="#knowledge">Knowledge Engineering</a><a href="#agents">Agentic Engineering</a><a href="#explorer">CorrespExplorer</a>
+  </nav>
+</header>
+<main class="spread">
+  <figure class="stage" aria-label="The Promptotyping planet. The illustration follows the active chapter.">
+    <div class="art" aria-hidden="true">
+      <div class="planet">
+        <img class="world" src="assets/planet.png" alt="">
+        <img class="vibe-world" src="assets/vibe-planet.png" alt="">
+      </div>
+      <svg class="leader" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="currentColor" stroke-width="1.7"/></marker></defs>
+        <path class="line" marker-end="url(#arrow)"/>
+      </svg>
+      <span class="annotation">Dissertation prototypes</span>
+    </div>
+    <figcaption>Vibe of Code <span>Vienna, December 2026</span></figcaption>
+  </figure>
+  <article aria-label="Translating research data into research artifacts">
+    <section id="vibe" aria-labelledby="vibe-title">
+      <div><h2 id="vibe-title">Vibe Coding <em>in 2024</em></h2>
+      <p>Two tools from my dissertation turn historical account books into different views. One follows connections through a network. The other uses a treemap to show how financial entries fit together.</p>
+      <div class="demos"><a href="https://chpollin.github.io/HistInfo/InfoVis/wheaton-network-vis/wheaton-network-vis.html"><img src="assets/wheaton.png" alt="">Wheaton network</a><a href="https://chpollin.github.io/HistInfo/InfoVis/srbas-treemap/webdev-sparql-result-treemap/"><img src="assets/basel.png" alt="">Basel treemap</a></div></div>
+    </section>
+    <section id="knowledge" aria-labelledby="knowledge-title">
+      <div><h2 id="knowledge-title">Knowledge <em>Engineering</em></h2>
+      <p>A researcher writes down the project’s question, the source and what is already known about it. In an Obsidian vault, agents can return to the same Markdown documents as the project develops.</p>
+      <dl><dt>research.md</dt><dd>The question and its scholarly context.</dd><dt>data.md</dt><dd>What the source records, including gaps and uncertainty.</dd><dt>design.md</dt><dd>Which decisions shape the tool and why.</dd></dl></div>
+    </section>
+    <section id="agents" aria-labelledby="agents-title">
+      <div><h2 id="agents-title">Agentic <em>Engineering</em></h2>
+      <p>An agent can delegate the inspection of dates and correspondents, then check the findings against the XML. The researcher can ask to see a particular letter before deciding how to represent it.</p>
+      <blockquote>Show me one of the letters that can be placed in 1913 but not on a particular day.</blockquote></div>
+    </section>
+    <section id="explorer" aria-labelledby="explorer-title">
+      <div><h2 id="explorer-title">Corresp<wbr>Explorer</h2>
+      <p>Of the 333 letters dated to 1913 in the Hugo Schuchardt Archiv, 328 give an exact day. Three give only the month and two only the year.</p>
+      <p>All five belong in the year’s correspondence. A separate list keeps them accessible without assigning them an invented day.</p>
+      <ul class="resources"><li><a href="http://localhost:8137/explore.html?json=data/hsa-letters.json&amp;view=letters&amp;yearMin=1913&amp;yearMax=1913">Inspect 1913 in the local explorer</a></li><li><a href="https://dhcraft.org/CorrespExplorer/">Open the public explorer</a></li><li><a href="https://github.com/DigitalHumanitiesCraft/Promptotyping">Read the Promptotyping repository</a></li></ul></div>
+    </section>
+  </article>
+</main>
+</body>
+</html>
