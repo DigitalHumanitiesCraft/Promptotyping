@@ -11,7 +11,7 @@ const scenes = {
   vibe: { label: 'Dissertation prototypes', target: [.38,.50], zoom: .98, dx: 0, dy: -2, color: '#6b4b37' },
   knowledge: { label: 'Obsidian vault', target: [.36,.21], zoom: 1.10, dx: 1, dy: 4, color: '#634681' },
   agents: { label: 'Delegating a task', target: [.68,.74], zoom: 1.09, dx: -2, dy: -6, color: '#265879' },
-  explorer: { label: 'Recorded dates', target: [.48,.49], zoom: 1.01, dx: 0, dy: -2, color: '#52653b' }
+  explorer: { label: 'Five letters without an exact day', target: [.075,.71], zoom: 1, dx: 0, dy: 0, color: '#52653b' }
 };
 
 function setScene(id) {
@@ -67,7 +67,6 @@ function mapOpening() {
     const x = label.left-box.left-label.height*1.35;
     const y = label.top-box.top+label.height/2;
     const paths = opening.querySelectorAll('.'+(key==='agents'?'agent':key)+'-lines path');
-    const [ax, ay] = targets[0];
     const jointX = left + (key==='knowledge'?.72:.82)*size;
     const jointY = top + (key==='knowledge'?.22:.66)*size;
     targets.forEach(([tx,ty],i)=>{
