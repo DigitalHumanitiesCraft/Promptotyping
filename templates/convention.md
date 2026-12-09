@@ -1,10 +1,10 @@
 ---
 title: Convention for Promptotyping Documents
 slug: convention
-version: "0.5"
+version: "0.6"
 status: complete
 language: en
-updated: 2026-11-17
+updated: 2026-12-09
 machine-url: https://dhcraft.org/Promptotyping/templates/convention.md
 ---
 # Convention for Promptotyping Documents
@@ -137,11 +137,9 @@ The frontmatter has a small mandatory core and two optional layers, because fewe
 | `authors` | list | the people responsible for the content |
 | `generated-with` | string | harness and LLM, see Provenance in the frontmatter |
 | `language` | string | language code (`de`, `en`) |
-| `version` | string | schema version of the repository's knowledge base |
+| `version` | string | schema version of the knowledge base, in `INDEX.md` only, see Schema version |
 | `topics` | list of wikilinks | fields of knowledge that frame the filling or reading of the document |
 | `related` | list | sibling documents in the same repository |
-
-`version` is the same in every document of a repository. All documents are raised together whenever the knowledge base is refactored, and the value marks that state.
 
 `topics` aligns the reading context and does not classify. It names the fields of knowledge in which an agent or reviewer is to situate itself, written as wikilinks to concept documents, such as `[[Information Visualisation]]` in a `design.md`. A repository without such concept documents treats them as plain identifiers. There is no controlled topic list. Topics are carried where a clear field of knowledge matters and omitted otherwise, typically in `INDEX.md`, `journal.md` and `plan.md`.
 
@@ -194,6 +192,14 @@ The field names carry no namespace prefix, because a colon in a YAML key forces 
 | `template` | `dcterms:conformsTo` |
 
 `status`, `method`, `generated-with` and `output-of` have no DCMI counterpart, and a mapping of the last two onto PROV is left open.
+
+### Schema version
+
+The schema version of a knowledge base stands once, in the frontmatter of `knowledge/INDEX.md`. The other knowledge documents inherit it and carry no top-level `version:` field of their own. The index states that it is the place where the schema version is maintained, and it names every domain contract that is versioned on its own, such as a data schema or a mapping. The schema version is raised when the shared contract of the documents changes, for instance their mandatory fields or their functions. A correction of content needs no new schema version.
+
+`updated` gives the last substantive change of the document that carries it and is changed in that document alone. Removing an inherited `version:` field by a mechanical edit leaves `updated` unchanged. Git identifies the full state of the content, and `template.version` names the template version a document follows, independently of the schema version.
+
+A repository that has declared another version rule keeps it until a targeted migration. In such a migration the action layer and the index are changed together, and only the inherited copies of the schema version are removed. Versions of domain contracts that stand on their own are kept.
 
 ## Template addressability
 
@@ -263,7 +269,7 @@ A refactored knowledge folder is checked against these questions.
 
 - Does every file name signal the routing question of its document?
 - Are research artefacts, source material, snapshots, handoffs and generated output kept apart from `knowledge/`?
-- Does every document carry the mandatory core, with a consistent `version:` across the repository and nested fields such as `project:`, `method:` and `knowledge-sources:` without flat substitutes like `method-url:`?
+- Does every document carry the mandatory core, with the schema version in `INDEX.md` alone and nested fields such as `project:`, `method:` and `knowledge-sources:` without flat substitutes like `method-url:`?
 - Is `knowledge-sources:` used only where external connections carry the substance?
 - Are the three structural principles recognisable, with no section on what is missing and no note that material lies elsewhere?
 - Does `knowledge/journal.md` begin with `## Open`, carrying the complete current list or "Nothing open.", and has any remaining `handoff.md` been moved into it?

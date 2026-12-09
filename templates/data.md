@@ -4,7 +4,7 @@ slug: data
 version: "0.3"
 status: complete
 language: en
-updated: 2026-11-14
+updated: 2026-12-09
 machine-url: https://dhcraft.org/Promptotyping/templates/data.md
 ---
 # Data template
@@ -124,7 +124,6 @@ project:
   repository: [Repository URL]
 status: draft
 language: [de | en]
-version: [Repository schema version]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
 authors: [Author 1, Author 2]

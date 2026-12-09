@@ -4,6 +4,8 @@ Changes to the Promptotyping templates, convention, knowledge base and site, per
 
 ## Unreleased
 
+- The schema version of a knowledge base stands once, in the frontmatter of `knowledge/INDEX.md`, and the other documents inherit it without a `version:` field of their own. A repository with a declared rule of its own keeps it until a targeted migration. The convention (0.6) and the index template (0.6) state the rule, and the frontmatter examples of the other templates no longer carry `version:`.
+
 - The case study VetMedAI Wissensbilanz is withdrawn with its row on the page, because its repository and live page are being deleted.
 - The knowledge base keeps acceptance apart from scholarly validation, lets a validated deterministic rule confirm beside a person, counts the agent instructions among the knowledge documents and describes Distillation as modelling, as the paper does. The terms gain entries for acceptance, the three kinds of engineering, the statuses and the validated deterministic rule.
 - The definition of Promptotyping and the passages on the Promptotype, the knowledge documents and the three kinds of checking stand in the repository's own words, so that no passage of eight words is shared with the manuscript of the paper. The terms are unchanged.

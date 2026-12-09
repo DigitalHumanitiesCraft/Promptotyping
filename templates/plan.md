@@ -4,7 +4,7 @@ slug: plan
 version: "0.3"
 status: complete
 language: en
-updated: 2026-11-14
+updated: 2026-12-09
 machine-url: https://dhcraft.org/Promptotyping/templates/plan.md
 ---
 # Plan template
@@ -45,7 +45,7 @@ The document follows the reduced required core of the [convention](convention.md
 - `topics:` is typically left out. The plan orders work and carries no thematic placement in a domain. The thematic topics live in the knowledge documents beside it.
 - `knowledge-sources:` is left out, since the plan carries no external references.
 - `updated:` is updated at every completed milestone. Next to the journal, the field is one of the most frequently changed in the knowledge base.
-- Additionally recommended are `language`, `version` (consistent across the repository), `authors` and `generated-with`, if the document was produced with LLM support. `authors` carries only people, and `generated-with` uses the format `Harness (LLM)`, for instance `Claude Code (Claude Opus 5)`. See the section *Provenance in the frontmatter* of the convention.
+- Additionally recommended are `language`, `authors` and `generated-with`, if the document was produced with LLM support. `authors` carries only people, and `generated-with` uses the format `Harness (LLM)`, for instance `Claude Code (Claude Opus 5)`. See the section *Provenance in the frontmatter* of the convention.
 
 ## Sections in detail
 
@@ -101,7 +101,6 @@ project:
   repository: [Repository URL]
 status: active
 language: [de | en]
-version: [Repository schema version]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
 authors: [Author 1, Author 2]

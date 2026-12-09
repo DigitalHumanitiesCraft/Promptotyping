@@ -10,7 +10,7 @@ status: active
 language: en
 version: "2.0"
 created: 2026-05-09
-updated: 2026-11-17
+updated: 2026-12-09
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 template:
@@ -34,8 +34,18 @@ related: [project, specification]
 - The operator's acceptance of the reworded definition is outstanding, "a working practice in which research data and their contexts are translated into research artefacts with frontier Large Language Model (LLM) agents, so that the artefacts fit the purposes of the researchers and the ways in which they work".
 - Promptotyping has not been evaluated with researchers outside the project. Use by external participants, an independently led transfer case, a documented unsuccessful or discontinued path and figures on the resources a project needs remain open. The agent role simulations of 2026-08-22 are a pre-test only.
 - Once the paper is published, the page and [project.md](project.md) cite it.
+- This knowledge base still carries `version: "2.0"` in every document. Under the rule of 2026-12-09 it keeps that state until a targeted migration, which changes `CLAUDE.md` and [INDEX.md](INDEX.md) together and removes the copies from the other documents.
+- The skill in the repository `promptotyping-skill` has not been checked for a statement that every document carries `version:`.
+- The convention gives no place for the schema version in a small repository whose navigation lives in `project.md` without an `INDEX.md`.
 
 ## Entries
+
+### 2026-12-09 The schema version stands in the index alone
+
+- Trigger: the operator decided on 2026-12-09 that the schema version of a knowledge base stands once, in the frontmatter of `knowledge/INDEX.md`, and that the other documents inherit it. The convention had asked for the same `version:` in every document, raised together.
+- Decided: the convention carries the rule in a section of its own, Schema version, with the operator's wording on `updated`, on `template.version` and on repositories that keep a declared rule until a targeted migration. The index template says that the index maintains the schema version and names domain contracts versioned on their own. The other templates drop `version:` from their frontmatter examples. The convention moves to 0.6 and the index template to 0.6, because their prescribed content changed. The other templates keep their version, as on 2026-11-17, when a rule changed in their text without a new number.
+- Changed: `templates/convention.md`, `templates/index.md`, the frontmatter examples of `architecture`, `data`, `design`, `domain-knowledge`, `journal`, `plan`, `project`, `specification` and `testing` under `templates/`, the frontmatter notes of `domain-knowledge`, `plan`, `project` and `testing`, `CHANGELOG.md`.
+- Evidence: a search of `templates/` for `Repository schema version` and `consistent across the repository` finds nothing, and `version: [Schema version of the knowledge base]` stands in the index template alone.
 
 ### 2026-11-28 Repository citation
 

@@ -4,7 +4,7 @@ slug: journal
 version: "0.7"
 status: complete
 language: en
-updated: 2026-11-17
+updated: 2026-12-09
 machine-url: https://dhcraft.org/Promptotyping/templates/journal.md
 ---
 # Journal template
@@ -95,7 +95,6 @@ method:
   url: https://dhcraft.org/Promptotyping/
 status: active
 language: [de | en]
-version: [Repository schema version]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
 authors: [Author 1, Author 2]

@@ -4,7 +4,7 @@ slug: testing
 version: "0.3"
 status: complete
 language: en
-updated: 2026-11-14
+updated: 2026-12-09
 machine-url: https://dhcraft.org/Promptotyping/templates/testing.md
 ---
 # Testing template
@@ -40,7 +40,7 @@ The document follows the reduced required core of the current convention, `title
 - `template:` recommended, as a block with `name`, `version` and `url`, where this template has been applied (see the section *Template addressability* of the [convention](convention.md)). teiCrafter already carries the field canonically with the dhcraft.org URL.
 - `status:` means the maturity of the document (`idea`, `draft`, `stub`, `complete`, `reviewed`, `archived`, plus `active` for ongoing process documents and `snapshot` for documents tied to a fixed date). It does not mean the operational state of the project. A testing document with a maintained state block can carry `snapshot` semantics, and the vocabulary of the convention is authoritative.
 - `topics:` typically `[[Software Testing]]`, `[[Regression]]`, `[[Test-Driven Development]]`, `[[Data Validation]]`, `[[Evaluation]]`. Edition and OCR projects add topics close to the domain such as `[[TEI XML]]`. They place the agent in the fields of knowledge in which a test strategy needs reasoning.
-- `version:` consistent across the repository, raised together with the sibling documents.
+- `version:` is left out, because the document inherits the schema version from `INDEX.md` (see the section *Schema version* of the [convention](convention.md)).
 - `authors:` carries only people, even when an LLM produced the text. `generated-with:` stands beside it in the format `Harness (LLM)`, for instance `Claude Code (Claude Opus 5)`, if the document was produced with LLM support. See the section *Provenance in the frontmatter* of the [convention](convention.md).
 - `related:` typically `architecture`, `specification`, `data`, the documents against which the tests measure.
 
@@ -131,7 +131,6 @@ status: draft
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
 language: [de | en]
-version: [Repository schema version]
 authors: [Author 1, Author 2]
 generated-with: [Harness (LLM), if relevant]
 topics: ["[[Software Testing]]", "[[Regression]]"]

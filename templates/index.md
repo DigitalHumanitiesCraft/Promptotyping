@@ -1,10 +1,10 @@
 ---
 title: Index template
 slug: index
-version: "0.5"
+version: "0.6"
 status: complete
 language: en
-updated: 2026-11-14
+updated: 2026-12-09
 machine-url: https://dhcraft.org/Promptotyping/templates/index.md
 ---
 # Index template
@@ -39,6 +39,7 @@ Fifth, the index explains every official or constitutive abbreviation that occur
 
 The index document follows the frontmatter schema of the [convention](convention.md) (required core `title, project, method, status, created, updated`). Specific to the index are the following fields.
 
+- `version:` carries the schema version of the whole knowledge base. The index is the only document that carries it, and the other documents inherit it (see the section *Schema version* of the [convention](convention.md)).
 - `topics:` is usually empty, since the index is a meta document of the project knowledge base and carries no thematic placement in the domain.
 - `related:` lists all sibling documents the index connects. This is the only place in the project knowledge base where `related:` must be complete.
 - `knowledge-sources:` is omitted, because the index carries no substance of content.
@@ -63,7 +64,7 @@ This section recommends orders for different concerns. It gives two to four path
 
 ### Convention
 
-This section points to the convention by which the project knowledge base is maintained. It holds a link to the [convention](convention.md) or the repository's variant and one sentence stating that it explains the naming contract, the frontmatter schema and the routing heuristic.
+This section points to the convention by which the project knowledge base is maintained. It holds a link to the [convention](convention.md) or the repository's variant and one sentence stating that it explains the naming contract, the frontmatter schema and the routing heuristic. A further sentence states that the schema version of the knowledge base is maintained in the frontmatter of the index and names every domain contract that carries a version of its own, such as a data schema or a mapping.
 
 ### Terms
 
@@ -90,7 +91,7 @@ project:
   repository: [Repository URL]
 status: draft
 language: [de | en]
-version: [Repository schema version]
+version: [Schema version of the knowledge base]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
 authors: [Author 1, Author 2]
@@ -100,7 +101,7 @@ method:
   url: https://dhcraft.org/Promptotyping/
 template:
   name: Index template
-  version: 0.5
+  version: 0.6
   url: https://dhcraft.org/Promptotyping/templates/index.md
 related: [project, data, specification, architecture, design, journal]
 ---
@@ -144,6 +145,8 @@ related: [project, data, specification, architecture, design, journal]
 ## Convention
 
 This project knowledge base follows the convention for Promptotyping Documents. It governs the naming contract, the frontmatter schema, the routing heuristic and the structural principles. See the [convention](https://dhcraft.org/Promptotyping/templates/convention.md).
+
+The schema version of this knowledge base stands in the frontmatter of this index, and the other documents inherit it. [Name each domain contract with a version of its own, such as a data schema or a mapping, or delete this sentence.]
 
 ## Terms
 

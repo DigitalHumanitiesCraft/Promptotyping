@@ -4,7 +4,7 @@ slug: project
 version: "0.3"
 status: complete
 language: en
-updated: 2026-11-14
+updated: 2026-12-09
 machine-url: https://dhcraft.org/Promptotyping/templates/project.md
 ---
 # Project template
@@ -68,7 +68,7 @@ The frontmatter follows the reduced required core of the [convention](convention
 
 Identification comprises `title` as the human-readable title and `project` as a nested field with `name` and `repository`.
 
-Status and versioning comprise `status` as document maturity (`idea`, `draft`, `stub`, `complete`, `reviewed`, `archived`, plus `active` and `snapshot`), which differs from the operational project status kept outside the project knowledge base. They further comprise `language` as a language code, `version` as a version number, and `created` and `updated` as dates in the format `YYYY-MM-DD`.
+Status and dates comprise `status` as document maturity (`idea`, `draft`, `stub`, `complete`, `reviewed`, `archived`, plus `active` and `snapshot`), which differs from the operational project status kept outside the project knowledge base. They further comprise `language` as a language code and `created` and `updated` as dates in the format `YYYY-MM-DD`. The document carries no `version:` field, because it inherits the schema version from `INDEX.md`.
 
 Responsibility comprises `authors` as a list that holds only people, even when an LLM produced the text, and `generated-with` for harness and LLM in the format `Harness (LLM)`, for example `Claude Code (Claude Opus 5)`, if the document was produced with LLM support. If a command reproduces the document, `output-of` with that command is added. See the section on provenance in the frontmatter of the [convention](convention.md).
 
@@ -144,7 +144,6 @@ project:
   repository: [Repository URL]
 status: draft
 language: [de | en]
-version: [Repository schema version]
 created: [YYYY-MM-DD]
 updated: [YYYY-MM-DD]
 authors: [Author 1, Author 2]
