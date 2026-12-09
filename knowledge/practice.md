@@ -14,7 +14,6 @@ template:
   version: 0.3
   url: https://dhcraft.org/Promptotyping/templates/domain-knowledge.md
 language: en
-version: "2.0"
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 topics: ["[[Promptotyping]]", "[[Knowledge Engineering]]", "[[Context Engineering]]", "[[Agentic Engineering]]"]

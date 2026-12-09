@@ -8,7 +8,6 @@ method:
   url: https://dhcraft.org/Promptotyping/
 status: active
 language: en
-version: "2.0"
 created: 2026-05-09
 updated: 2026-12-09
 authors: [Christopher Pollin]
@@ -34,11 +33,16 @@ related: [project, specification]
 - The operator's acceptance of the reworded definition is outstanding, "a working practice in which research data and their contexts are translated into research artefacts with frontier Large Language Model (LLM) agents, so that the artefacts fit the purposes of the researchers and the ways in which they work".
 - Promptotyping has not been evaluated with researchers outside the project. Use by external participants, an independently led transfer case, a documented unsuccessful or discontinued path and figures on the resources a project needs remain open. The agent role simulations of 2026-08-22 are a pre-test only.
 - Once the paper is published, the page and [project.md](project.md) cite it.
-- This knowledge base still carries `version: "2.0"` in every document. Under the rule of 2026-12-09 it keeps that state until a targeted migration, which changes `CLAUDE.md` and [INDEX.md](INDEX.md) together and removes the copies from the other documents.
-- The skill in the repository `promptotyping-skill` has not been checked for a statement that every document carries `version:`.
 - The convention gives no place for the schema version in a small repository whose navigation lives in `project.md` without an `INDEX.md`.
 
 ## Entries
+
+### 2026-12-09 This knowledge base migrated to the schema version in the index
+
+- Trigger: the open point that this knowledge base still carried the schema version in every document.
+- Changed: the top-level `version:` field is removed from the six documents beside the index, and [INDEX.md](INDEX.md) says that it maintains the schema version. `CLAUDE.md` stated no version rule and is unchanged. `updated` stays as it was in the six documents, as the convention provides for this mechanical edit.
+- Found: the skill in the repository `promptotyping-skill` makes no statement that every document carries `version:`. The only version it names is its own in the frontmatter of `SKILL.md`.
+- Evidence: `git grep -n -E '^version:' -- knowledge` returns `knowledge/INDEX.md` alone, and `git grep -n -i version -- promptotyping` in the skill repository returns no schema statement.
 
 ### 2026-12-09 The schema version stands in the index alone
 

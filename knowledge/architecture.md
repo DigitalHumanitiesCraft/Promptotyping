@@ -5,7 +5,6 @@ project:
   repository: https://github.com/DigitalHumanitiesCraft/Promptotyping
 status: complete
 language: en
-version: "2.0"
 created: 2026-05-09
 updated: 2026-11-14
 authors: [Christopher Pollin]

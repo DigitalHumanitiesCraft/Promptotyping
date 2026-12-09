@@ -24,6 +24,8 @@ related: [project, practice, specification, architecture, design, journal]
 
 This knowledge base describes Promptotyping and how it came about, and it is the worked example of the practice, the Promptotyping specification documented with its own templates. It is written for researchers, reviewers and coding agents who do not know the project. The templates themselves lie in [templates/](../templates/), the documented projects in [case-studies/](../case-studies/), and the skill in its [own repository](https://github.com/DigitalHumanitiesCraft/promptotyping-skill).
 
+The schema version of this knowledge base is maintained in the frontmatter of this index, and the other documents inherit it. No domain contract in this repository is versioned on its own. The templates and their convention under `templates/` carry their own versions, which `template.version` cites.
+
 ## Documents
 
 | Path | Function | Routing question | Updated |
