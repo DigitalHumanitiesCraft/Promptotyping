@@ -9,7 +9,7 @@ method:
 status: active
 language: en
 created: 2026-05-09
-updated: 2026-12-09
+updated: 2026-12-11
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 template:
@@ -36,6 +36,12 @@ related: [project, specification]
 - The convention gives no place for the schema version in a small repository whose navigation lives in `project.md` without an `INDEX.md`.
 
 ## Entries
+
+### 2026-12-11 Access to evidence in the case studies
+
+Changed. The [README](https://github.com/DigitalHumanitiesCraft/Promptotyping#what-can-a-reviewer-check) links directly to the checks and limits documented in two cases.
+
+Evidence. [SZD-HTR](../case-studies/szd-htr.md#limits) describes the scope of image comparison. [Klawiter Bibliography Rescue](../case-studies/klawiter-rescue.md#limits) identifies the source used to check the extracted records.
 
 ### 2026-12-09 This knowledge base migrated to the schema version in the index
 

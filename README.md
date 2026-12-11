@@ -10,6 +10,13 @@ Promptotyping is a working practice in which research data and their contexts ar
 
 The site at https://dhcraft.org/Promptotyping/ shows the same on one page.
 
+## What can a reviewer check?
+
+- [SZD-HTR](case-studies/szd-htr.md#methodological-contribution) distinguishes a model comparison from a human reading against the facsimile. Its [limits](case-studies/szd-htr.md#limits) explain which errors can survive the comparison.
+- [Klawiter Bibliography Rescue](case-studies/klawiter-rescue.md#methodological-contribution) traces the origin of individual bibliographic values. Its [limits](case-studies/klawiter-rescue.md#limits) explain what a comparison with the database dump can establish.
+
+Both cases illustrate [how verification, agentic review and scholarly validation differ](knowledge/practice.md#checking). Their purpose is to document decisions in specific projects. An independent evaluation of how well the practice transfers to other research teams remains open.
+
 ## What is here
 
 - [`templates/`](templates/) holds the templates of the Promptotyping Documents, the knowledge documents of a project, and the [convention](templates/convention.md) they follow. This repository is their single source. Each file is also readable as plain Markdown at `https://dhcraft.org/Promptotyping/templates/<name>.md`.
