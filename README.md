@@ -45,4 +45,4 @@ Cite the practice through [CITATION.cff](CITATION.cff), which GitHub offers unde
 
 ## Working on this repository
 
-[CLAUDE.md](CLAUDE.md) is the agent's entry point. The site is one hand-written page without a build step. Serve the repository root locally with `python -m http.server 8000`. The Pages workflow publishes an explicit list of paths and packs the templates into one archive.
+[CLAUDE.md](CLAUDE.md) is the agent's entry point. The site is one hand-written page without a build step. For a local preview, run `python -m http.server 8000 --bind 127.0.0.1` in the repository root and open `http://127.0.0.1:8000/`. The [Pages workflow](.github/workflows/pages.yml) assembles the [published files and template archive](knowledge/architecture.md#build-and-deployment). A fresh checkout contains the individual templates.

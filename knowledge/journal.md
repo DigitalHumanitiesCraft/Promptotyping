@@ -37,6 +37,12 @@ related: [project, specification]
 
 ## Entries
 
+### 2026-12-12 Local preview and published files
+
+Changed. The [README](../README.md#working-on-this-repository) links the local preview to the deployment description. A local download and the archive assembled for publication can differ.
+
+Evidence. The [workflow](../.github/workflows/pages.yml) copies tracked paths and creates the ZIP from the template files and licence. Git tracks no ZIP under `downloads/`.
+
 ### 2026-12-12 Exploratory data analysis
 
 Changed. [Exploration](practice.md#exploration) describes when researchers can use exploratory data analysis in an early Promptotype. The example shows how changing the selection of collections can lead to a new question and a requirement for the next iteration.

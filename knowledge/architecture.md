@@ -6,7 +6,7 @@ project:
 status: complete
 language: en
 created: 2026-05-09
-updated: 2026-11-14
+updated: 2026-12-12
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 method:
@@ -97,4 +97,6 @@ Beside the components above, the repository root holds these files.
 
 ## Build and deployment
 
-Locally the repository root is served with any static server, for example `python -m http.server 8000`, and opened at `http://localhost:8000`. A push to `main` runs `.github/workflows/pages.yml`, which assembles the published tree from an explicit list of paths and uploads it to GitHub Pages without Jekyll processing. The list holds `index.html`, `404.html`, `LICENSE`, `CITATION.cff`, `assets/`, `templates/`, `case-studies/` and `knowledge/`, and a new folder the page links has to be added to it. The workflow then packs `templates/*.md` and `LICENSE` into `downloads/promptotyping-templates.zip`, which the page offers for download and `.gitignore` keeps out of the repository. `README.md`, `CHANGELOG.md`, `CLAUDE.md` and the workflow itself stay in the repository. The workflow file is the source of truth for what is published, and the site is served at https://dhcraft.org/Promptotyping/ through the DHCraft domain.
+The [local preview](../README.md#working-on-this-repository) serves the checkout directly. It can expose untracked files on the local machine. A ZIP found under `downloads/` may come from an earlier build. A fresh checkout has no generated archive.
+
+A push to `main` runs the [Pages workflow](../.github/workflows/pages.yml), which assembles the published tree from an explicit list of paths and uploads it to GitHub Pages without Jekyll processing. The list holds `index.html`, `404.html`, `LICENSE`, `CITATION.cff`, `assets/`, `templates/`, `case-studies/` and `knowledge/`, and a new folder the page links has to be added to it. The workflow then packs `templates/*.md` and `LICENSE` into `downloads/promptotyping-templates.zip`, which the page offers for download and `.gitignore` keeps out of the repository. `README.md`, `CHANGELOG.md`, `CLAUDE.md` and the workflow itself stay in the repository. The workflow file is the source of truth for what is published, and the site is served at https://dhcraft.org/Promptotyping/ through the DHCraft domain.
