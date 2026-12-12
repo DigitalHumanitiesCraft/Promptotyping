@@ -33,7 +33,7 @@ From then on you say what you want in your own words. The skill reads the templa
 
 ## Origin
 
-Promptotyping grew out of research software development in the digital humanities. The term first named the generation of project-specific interfaces with LLMs in a [dissertation at the University of Graz](https://unipub.uni-graz.at/obvugrhs/12127700) (2025), and the practice was described in blog posts on [DHCraft](https://dhcraft.org/excellence/blog/Promptotyping/) (2025) and [L.I.S.A.](https://lisa.gerda-henkel-stiftung.de/digitale_geschichte_pollin) (2026). The paper on the practice (Pollin 2026, Promptotyping, submitted) traces it through three cases, [CorrespExplorer](case-studies/corresp-explorer.md), [SZD-HTR](case-studies/szd-htr.md) and [Klawiter-Rescue](case-studies/klawiter-rescue.md).
+Promptotyping grew out of research software development in the digital humanities. The term first named the generation of project-specific interfaces with LLMs in a [dissertation at the University of Graz](https://unipub.uni-graz.at/obvugrhs/12127700) (2025), and the practice was described in blog posts on [DHCraft](https://dhcraft.org/excellence/blog/Promptotyping/) (2025) and [L.I.S.A.](https://lisa.gerda-henkel-stiftung.de/digitale_geschichte_pollin) (2026). A manuscript in preparation examines the practice through three cases, [CorrespExplorer](case-studies/corresp-explorer.md), [SZD-HTR](case-studies/szd-htr.md) and [Klawiter-Rescue](case-studies/klawiter-rescue.md).
 
 ## Limits, licence and citation
 

@@ -6,7 +6,7 @@ project:
 status: complete
 language: en
 created: 2026-05-09
-updated: 2026-11-14
+updated: 2026-12-12
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 method:
@@ -57,7 +57,7 @@ Nothing on the page opens or closes, a rule of the operator of 2026-07-29. Links
 
 ## Visualisation logic
 
-The page carries Figures 1 and 2 of the paper on the practice, sourced only as Pollin 2026, Promptotyping, submitted. The first, `assets/img/promptotyping-practice.svg`, stands under the lead and shows the practice from the research data and their contexts through the four forms of work to the Promptotype as one box, with the three kinds of engineering at their places. The second, `assets/img/promptotype-example.svg`, follows the two paragraphs and opens a Promptotype with CorrespExplorer as the example, with a selection of the documents of its knowledge base. Both are embedded as images with fixed colours on a white ground, without a heading over them or a caption under them, and the README embeds the same files. Title, description and alternative text state their content, and every label is set at no less than 18 units. On a narrow screen a figure keeps the width at which its lettering reads, and its frame scrolls sideways.
+The page uses the two diagrams from the manuscript in preparation. The first, `assets/img/promptotyping-practice.svg`, stands under the lead and shows the practice from the research data and their contexts through the four forms of work to the Promptotype as one box, with the three kinds of engineering at their places. The second, `assets/img/promptotype-example.svg`, follows the two paragraphs and opens a Promptotype with CorrespExplorer as the example, with a selection of the documents of its knowledge base. Both are embedded as images with fixed colours on a white ground, without a heading over them or a caption under them, and the README embeds the same files. Title, description and alternative text state their content, and every label is set at no less than 18 units. On a narrow screen a figure keeps the width at which its lettering reads, and its frame scrolls sideways. A link above each frame opens the complete SVG in the browser so that readers can zoom in or see the whole diagram. Section links wrap to keep every destination visible.
 
 ## Accessibility
 

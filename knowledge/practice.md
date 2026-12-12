@@ -8,7 +8,7 @@ method:
   url: https://dhcraft.org/Promptotyping/
 status: complete
 created: 2026-11-14
-updated: 2026-11-17
+updated: 2026-12-12
 template:
   name: Domain knowledge template
   version: 0.3
@@ -175,7 +175,7 @@ An unknown answer is settled before implementation, and a no excludes the iterat
 - The dissertation in which Promptotyping originates, University of Graz, 2025, https://unipub.uni-graz.at/obvugrhs/12127700
 - The first public description on the DHCraft blog, 2025, https://dhcraft.org/excellence/blog/Promptotyping
 - The description on L.I.S.A., 2026, https://lisa.gerda-henkel-stiftung.de/digitale_geschichte_pollin
-- The paper on the practice, Pollin 2026, Promptotyping, submitted, maintained outside this repository.
+- The manuscript on Promptotyping is in preparation and maintained outside this repository.
 - The Promptotyping skill, https://github.com/DigitalHumanitiesCraft/promptotyping-skill
 - Two videos, an introduction to the practice (https://youtu.be/8sUe4Jkh3uQ) and a continuous demonstration that turns a set of spreadsheets into a dashboard (https://youtu.be/hd_a-NBO_S4).
 - The documented projects in [case-studies/](../case-studies/).

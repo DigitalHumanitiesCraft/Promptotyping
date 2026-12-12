@@ -9,7 +9,7 @@ method:
 status: active
 language: en
 created: 2026-05-09
-updated: 2026-12-11
+updated: 2026-12-12
 authors: [Christopher Pollin]
 generated-with: Claude Code (Claude Fable 5.2, Claude Opus 5.5)
 template:
@@ -36,6 +36,14 @@ related: [project, specification]
 - The convention gives no place for the schema version in a small repository whose navigation lives in `project.md` without an `INDEX.md`.
 
 ## Entries
+
+### 2026-12-12 Narrow screens and manuscript status
+
+Found. At 360 CSS pixels the section links needed 390 pixels in a 326-pixel navigation area. The last link was out of view.
+
+Changed. Section links wrap, and narrow screens offer a direct link to each complete diagram. The README, practice and design documents identify the paper as a manuscript in preparation.
+
+Evidence. In Edge the section links fit at 320, 360, 390, 768, 1024 and 1440 CSS pixels. Both SVGs opened by keyboard. The citation link worked with JavaScript disabled. The local server returned 404 for the browser's optional root favicon request on opening a standalone SVG.
 
 ### 2026-12-11 Access to evidence in the case studies
 

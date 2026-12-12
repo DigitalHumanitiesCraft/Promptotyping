@@ -98,9 +98,12 @@ dfn { font-style: italic; font-weight: 600; }
   .cite { position: static; max-inline-size: var(--text-width); box-sizing: border-box; }
 }
 
-/* On a narrow screen the repository link stays beside the brand and the section links take
-   the second line, so the header keeps two lines. */
-@media (max-width: 47.99rem) {
+/* Keep every section visible when the header runs out of space. */
+.dh-nav ul { flex-wrap: wrap; overflow: visible; }
+.figure-link { display: none; }
+@media (max-width: 54rem) {
+  .figure-link { display: inline-flex; align-items: center; min-block-size: var(--dh-tap); }
+
   .repo-link { order: 2; margin-inline-start: auto; }
-  .dh-nav { order: 3; }
+  .dh-nav { order: 3; flex-basis: 100%; }
 }
