@@ -37,6 +37,12 @@ related: [project, specification]
 
 ## Entries
 
+### 2026-12-12 Exploratory data analysis
+
+Changed. [Exploration](practice.md#exploration) describes when researchers can use exploratory data analysis in an early Promptotype. The example shows how changing the selection of collections can lead to a new question and a requirement for the next iteration.
+
+Evidence. The example specifies which records count in both parts of the proportion when a collection is excluded.
+
 ### 2026-12-12 Narrow screens and manuscript status
 
 Found. At 360 CSS pixels the section links needed 390 pixels in a 326-pixel navigation area. The last link was out of view.
